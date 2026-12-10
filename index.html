@@ -1,0 +1,419 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>PS2 AI Sitcom Guide · Nerd</title>
+<link rel="icon" type="image/png" href="data:image/png;base64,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">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600;700;800&family=Geist+Mono:wght@400;500&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --bg: #0b0b0d; --panel: #141318; --panel-2: #1b1a21; --line: #2a2831;
+    --text: #f2f1f5; --muted: #a3a0ad; --dim: #75727e;
+    --o1: #ff7a14; --o2: #ff2e20; --grad: linear-gradient(135deg, #ff7a14, #ff2e20);
+    --blue: #6f8cff; --code: #0f0e13;
+  }
+  * { box-sizing: border-box; }
+  html { overflow-x: hidden; scroll-behavior: smooth; scroll-padding-top: 80px; }
+  body { margin: 0; background: var(--bg); color: var(--text); font-family: Geist, "Segoe UI", system-ui, sans-serif; font-size: 17px; line-height: 1.7; -webkit-font-smoothing: antialiased; }
+  a { color: var(--o1); }
+  ::selection { background: #ff5a1a55; }
+
+  /* Top bar */
+  .top { position: sticky; top: 0; z-index: 20; background: rgba(11,11,13,.85); backdrop-filter: blur(12px); border-bottom: 1px solid var(--line); }
+  .top-in { max-width: 1180px; margin: 0 auto; padding: 12px 20px; display: flex; align-items: center; gap: 12px; }
+  .brand { display: flex; align-items: center; gap: 10px; text-decoration: none; color: var(--text); font-weight: 800; font-size: 19px; letter-spacing: -.01em; }
+  .brand img { width: 34px; height: 34px; border-radius: 9px; }
+  .top .by { margin-left: auto; color: var(--muted); font-size: 14px; }
+  .top .by b { color: var(--text); }
+  .progress { height: 2px; background: var(--grad); width: 0; }
+
+  /* Hero */
+  .hero { max-width: 1180px; margin: 0 auto; padding: 64px 20px 40px; position: relative; overflow: hidden; }
+  .hero::before { content: ""; position: absolute; right: 0; top: 10px; width: 420px; height: 420px; background: radial-gradient(circle, #ff5a1a40, transparent 65%); pointer-events: none; }
+  .pill { display: inline-flex; align-items: center; gap: 8px; border: 1px solid var(--line); background: var(--panel); padding: 6px 14px; border-radius: 999px; font-size: 13px; color: var(--muted); letter-spacing: .04em; text-transform: uppercase; }
+  .pill i { width: 8px; height: 8px; border-radius: 50%; background: var(--grad); }
+  h1 { font-size: clamp(36px, 6vw, 64px); line-height: 1.05; letter-spacing: -.03em; margin: 22px 0 16px; font-weight: 800; max-width: 820px; position: relative; }
+  h1 span { background: var(--grad); -webkit-background-clip: text; background-clip: text; color: transparent; }
+  .hero p.sub { font-size: 20px; color: var(--muted); max-width: 640px; margin: 0 0 28px; }
+  .stats { display: grid; grid-template-columns: repeat(3, minmax(0,1fr)); gap: 14px; max-width: 720px; }
+  .stat { background: var(--panel); border: 1px solid var(--line); border-radius: 14px; padding: 16px 18px; }
+  .stat b { display: block; font-size: 26px; font-weight: 800; }
+  .stat small { color: var(--muted); font-size: 14px; }
+  .made { margin-top: 26px; color: var(--muted); font-size: 15px; display: flex; align-items: center; gap: 10px; }
+  .made img { width: 26px; height: 26px; border-radius: 7px; }
+  .made b { color: var(--text); }
+
+  .preview { margin-top: 34px; max-width: 860px; background: var(--panel); border: 1px solid var(--line); border-radius: 18px; padding: 14px; position: relative; }
+  .preview-h { display: flex; align-items: center; gap: 10px; padding: 2px 4px 12px; font-weight: 700; font-size: 16px; }
+  .preview-h .dot { width: 9px; height: 9px; border-radius: 50%; background: #ff2e20; box-shadow: 0 0 0 4px #ff2e2033; }
+  .preview-h small { margin-left: auto; color: var(--muted); font-weight: 500; font-size: 13px; }
+  .preview video { display: block; width: 100%; aspect-ratio: 16 / 9; border-radius: 12px; background: #000; }
+  .preview p { margin: 12px 4px 2px; color: var(--muted); font-size: 15px; }  /* Layout */
+  .wrap { max-width: 1180px; margin: 0 auto; padding: 0 20px 80px; display: grid; grid-template-columns: 250px minmax(0,1fr); gap: 48px; }
+  nav.toc { position: sticky; top: 84px; align-self: start; max-height: calc(100vh - 100px); overflow: auto; }
+  nav.toc .lbl { font-size: 12px; text-transform: uppercase; letter-spacing: .1em; color: var(--dim); margin-bottom: 10px; }
+  nav.toc a { display: flex; gap: 10px; padding: 8px 12px; border-radius: 9px; color: var(--muted); text-decoration: none; font-size: 15px; line-height: 1.4; border-left: 2px solid transparent; }
+  nav.toc a span { color: var(--dim); font-family: "Geist Mono", monospace; font-size: 13px; padding-top: 1px; }
+  nav.toc a:hover { background: var(--panel); color: var(--text); }
+  nav.toc a.active { background: var(--panel); color: var(--text); border-left-color: var(--o1); }
+  nav.toc a.active span { color: var(--o1); }
+  main { min-width: 0; max-width: 780px; }
+
+  section { padding: 36px 0; border-top: 1px solid var(--line); }
+  section:first-child { border-top: 0; padding-top: 8px; }
+  h2 { font-size: 30px; letter-spacing: -.02em; line-height: 1.2; margin: 0 0 14px; display: flex; align-items: center; gap: 14px; }
+  h2 .n { flex-shrink: 0; width: 40px; height: 40px; border-radius: 11px; background: var(--grad); color: #fff; font-size: 18px; display: inline-flex; align-items: center; justify-content: center; font-weight: 800; }
+  h3 { font-size: 21px; margin: 30px 0 10px; letter-spacing: -.01em; }
+  h3 .part { color: var(--o1); font-family: "Geist Mono", monospace; font-size: 14px; font-weight: 500; display: block; letter-spacing: .06em; text-transform: uppercase; margin-bottom: 2px; }
+  p { margin: 0 0 14px; }
+  .lead { font-size: 19px; color: var(--muted); }
+  strong, b { color: #fff; }
+  ul { padding-left: 22px; margin: 6px 0 16px; }
+  li { margin-bottom: 6px; }
+  code { font-family: "Geist Mono", monospace; font-size: .86em; background: var(--panel-2); border: 1px solid var(--line); padding: 1px 7px; border-radius: 6px; color: #ffd2b8; }
+
+  /* Steps */
+  ol.steps { list-style: none; counter-reset: s var(--start, 0); padding: 0; margin: 14px 0; }
+  ol.steps > li { counter-increment: s; position: relative; padding: 0 0 18px 52px; margin: 0; }
+  ol.steps > li::before { content: counter(s); position: absolute; left: 0; top: -2px; width: 34px; height: 34px; border-radius: 50%; background: var(--panel-2); border: 1.5px solid var(--o1); color: var(--o1); font-weight: 800; display: flex; align-items: center; justify-content: center; font-size: 15px; }
+  ol.steps > li::after { content: ""; position: absolute; left: 16.5px; top: 36px; bottom: 4px; width: 1px; background: var(--line); }
+  ol.steps > li:last-child::after { display: none; }
+
+  /* Prompt / code box */
+  .prompt { background: var(--code); border: 1px solid var(--line); border-radius: 14px; margin: 12px 0 16px; overflow: hidden; }
+  .prompt-h { display: flex; align-items: center; justify-content: space-between; gap: 10px; padding: 9px 10px 9px 16px; background: var(--panel); border-bottom: 1px solid var(--line); }
+  .prompt-h span { font-family: "Geist Mono", monospace; font-size: 12.5px; letter-spacing: .08em; text-transform: uppercase; color: var(--muted); }
+  .prompt-h span::before { content: "● "; color: var(--o1); }
+  .copy { appearance: none; border: 0; cursor: pointer; background: var(--grad); color: #fff; font: 600 14px Geist, sans-serif; padding: 8px 16px; border-radius: 9px; display: inline-flex; align-items: center; gap: 7px; transition: transform .1s, filter .15s; }
+  .copy:hover { filter: brightness(1.1); }
+  .copy:active { transform: scale(.96); }
+  .copy.done { background: #1fae5b; }
+  .copy svg { width: 15px; height: 15px; }
+  .prompt pre { margin: 0; padding: 16px 18px; font-family: "Geist Mono", Consolas, monospace; font-size: 15px; line-height: 1.65; color: #ecebf2; white-space: pre-wrap; word-break: break-word; }
+
+  /* Callouts */
+  .note { border: 1px solid var(--line); border-left: 3px solid var(--blue); background: #15172299; border-radius: 0 12px 12px 0; padding: 14px 18px; margin: 16px 0; }
+  .note.warn { border-left-color: var(--o1); background: #1f150f99; }
+  .note.video { border-left-color: #ff0033; background: #200d1299; }
+  .note > b:first-child { display: block; margin-bottom: 4px; }
+  .note p:last-child { margin: 0; }
+
+  /* Tables */
+  .tbl { overflow-x: auto; margin: 12px 0 18px; border: 1px solid var(--line); border-radius: 12px; }
+  table { width: 100%; border-collapse: collapse; font-size: 15.5px; min-width: 460px; }
+  th { text-align: left; background: var(--panel-2); color: var(--muted); font-weight: 600; font-size: 13px; text-transform: uppercase; letter-spacing: .06em; padding: 11px 14px; }
+  td { padding: 12px 14px; border-top: 1px solid var(--line); vertical-align: top; }
+
+  .flow { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; margin: 14px 0 18px; }
+  .flow span { background: var(--panel); border: 1px solid var(--line); border-radius: 10px; padding: 8px 12px; font-size: 14.5px; font-weight: 600; }
+  .flow i { color: var(--o1); font-style: normal; font-weight: 800; }
+
+  .beats { border: 1px solid var(--line); border-radius: 14px; overflow: hidden; margin: 14px 0; }
+  .beat { display: grid; grid-template-columns: 40px 1fr; gap: 14px; padding: 14px 16px; border-top: 1px solid var(--line); background: var(--panel); }
+  .beat:first-child { border-top: 0; }
+  .beat .k { width: 34px; height: 34px; border-radius: 9px; background: var(--grad); color: #fff; font-weight: 800; display: flex; align-items: center; justify-content: center; }
+
+  .check { list-style: none; padding: 0; }
+  .check li { margin: 0; }
+  .check label { display: flex; gap: 12px; align-items: flex-start; padding: 10px 12px; border-radius: 10px; cursor: pointer; }
+  .check label:hover { background: var(--panel); }
+  .check input { accent-color: var(--o1); width: 18px; height: 18px; margin-top: 5px; flex-shrink: 0; }
+  .check input:checked + span { color: var(--dim); text-decoration: line-through; }
+
+  .vbtn { display: inline-flex; align-items: center; gap: 10px; margin-top: 8px; background: #ff0033; color: #fff; text-decoration: none; font-weight: 700; padding: 11px 18px; border-radius: 10px; }
+  .vbtn:hover { filter: brightness(1.1); }
+
+  footer { border-top: 1px solid var(--line); }
+  .foot { max-width: 1180px; margin: 0 auto; padding: 28px 20px 40px; display: flex; gap: 16px; align-items: flex-start; color: var(--dim); font-size: 14px; }
+  .foot img { width: 40px; height: 40px; border-radius: 10px; flex-shrink: 0; }
+  .foot b { color: var(--text); }
+
+  .toast { position: fixed; bottom: 24px; left: 50%; transform: translate(-50%, 20px); opacity: 0; background: #1fae5b; color: #fff; font-weight: 600; padding: 10px 18px; border-radius: 10px; transition: .2s; pointer-events: none; z-index: 50; }
+  .toast.show { opacity: 1; transform: translate(-50%, 0); }
+
+  @media (max-width: 900px) {
+    .wrap { grid-template-columns: minmax(0,1fr); gap: 0; }
+    nav.toc { position: static; max-height: none; background: var(--panel); border: 1px solid var(--line); border-radius: 14px; padding: 14px; margin-bottom: 20px; }
+    .top .by { display: none; }
+  }
+  @media (max-width: 560px) {
+    body { font-size: 16px; }
+    .hero { padding-top: 40px; }
+    .stats { grid-template-columns: 1fr; }
+    h2 { font-size: 24px; }
+    .prompt pre { font-size: 14px; }
+    ol.steps > li { padding-left: 46px; }
+  }
+</style>
+</head>
+<body>
+<header class="top">
+  <div class="top-in">
+    <a class="brand" href="#"><img src="data:image/png;base64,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" alt="Nerd logo">Nerd</a>
+    <div class="by">Made by <b>Javesh Khan</b></div>
+  </div>
+  <div class="progress" id="progress"></div>
+</header>
+
+<div class="hero">
+  <span class="pill"><i></i>Step-by-step guide · Faceless format</span>
+  <h1>AI se banao <span>PS2-style</span> sitcom videos</h1>
+  <p class="sub">2003 ke PlayStation 2 game cutscene jaise low-poly characters, deadpan jokes aur bade yellow subtitles. Na actor, na camera, har frame AI se.</p>
+  <div class="stats">
+    <div class="stat"><b>3</b><small>Fixed characters, har episode me same</small></div>
+    <div class="stat"><b>2 × 15s</b><small>Clips per episode (~30 sec)</small></div>
+    <div class="stat"><b>&lt; 8</b><small>Words per dialogue line</small></div>
+  </div>
+</div>
+
+<div class="wrap">
+  <nav class="toc" id="toc">
+    <div class="lbl">Is guide me</div>
+    <a href="#s1"><span>01</span>Yeh format kya hai</a>
+    <a href="#s2"><span>02</span>Kya-kya chahiye</a>
+    <a href="#s3"><span>03</span>Setup: step by step</a>
+    <a href="#s4"><span>04</span>Apni cast banao</a>
+    <a href="#s5"><span>05</span>Khaali location banao</a>
+    <a href="#s6"><span>06</span>Episode likho</a>
+    <a href="#s7"><span>07</span>Video clips banao</a>
+    <a href="#s8"><span>08</span>PS2 game wala look</a>
+    <a href="#s9"><span>09</span>Post kaise karein</a>
+    <a href="#s10"><span>10</span>Quick checklist</a>
+  </nav>
+
+  <main>
+    <section id="s1">
+      <h2><span class="n">1</span>Yeh format kya hai</h2>
+      <p class="lead">Chhote comedy videos jo dekhne me 2003 ke PS2 game ki cutscene lagte hain: low-poly characters jinke chehre par flat facets dikhte hain, blurry textures, har video me wahi cast, 2-3 chhoti lines aur bade yellow subtitles.</p>
+      <p>Is format ko Instagram par <b>@3ddamien.off</b> ne viral kiya (220K+ followers, ek video par 740K+ likes). Woh apna method $69.99 me bechte hain. Yeh guide aapko wahi format free me sikhati hai.</p>
+      <div class="note"><b>Joke hamesha ek jaisa hota hai</b><p>Dono aadmi ek-doosre ki bekaar baaton ko gyaan ki tarah support karte hain, aur sirf aurat logic se baat karti hai. Kuch episodes ke baad log characters ko pehchaanne lagte hain aur agle episode ke liye wapas aate hain.</p></div>
+    </section>
+
+    <section id="s2">
+      <h2><span class="n">2</span>Kya-kya chahiye</h2>
+      <div class="tbl"><table>
+        <tr><th>Tool</th><th>Kaam</th></tr>
+        <tr><td><b>Claude</b> + <b>ps2-sitcom skill</b></td><td>Poora process step by step chalata hai: script, prompts, finishing</td></tr>
+        <tr><td><b>Nano Banana 2</b></td><td>Character sheets aur locations ki images</td></tr>
+        <tr><td><b>Seedance 2.5</b></td><td>Video clips: awaaz aur lip-sync ke saath</td></tr>
+        <tr><td><b>Arcads</b> ya <b>Higgsfield</b></td><td>AI media connector jisme upar ke dono models milte hain</td></tr>
+        <tr><td><b>FFmpeg, Python, faster-whisper</b></td><td>Clips jodna, PS2 look, speed-up aur yellow subtitles (Setup Part A me Claude khud install karega)</td></tr>
+      </table></div>
+      <div class="note"><b>Skill kahan milegi?</b><p>ps2-sitcom Claude skill aur poori prompt library Mau Baron ne free share ki hai. Download unke page se karo: <a href="https://sauce.maubaron.com/r/ps2" target="_blank" rel="noopener">sauce.maubaron.com/r/ps2</a>. Page kholne ke liye X par @maubaron ko follow karna hota hai, aur unki post ka link paste karna hota hai: <code>https://x.com/maubaron/status/2130366284785414592</code></p></div>
+    </section>
+
+    <section id="s3">
+      <h2><span class="n">3</span>Setup: step by step</h2>
+      <p>Setup sirf ek baar karna hai. Steps <b>isi order</b> me follow karo.</p>
+
+      <h3><span class="part">Part A</span>PC ke zaroori tools (sabse pehle)</h3>
+      <p>Finishing scripts ke liye PC me yeh tools chahiye. Beginners ko aksar pata nahi hota, isliye pehle Claude se install karwao:</p>
+      <div class="tbl"><table>
+        <tr><th>Tool</th><th>Kis kaam ka</th></tr>
+        <tr><td><b>Python</b></td><td>Finishing scripts isi par chalti hain</td></tr>
+        <tr><td><b>FFmpeg</b></td><td>Dono clips jodna, PS2 resolution, 1.5x speed</td></tr>
+        <tr><td><b>faster-whisper</b> (light "base" model)</td><td>Dialogue ke timestamps, yellow subtitles ke liye</td></tr>
+      </table></div>
+      <div class="note"><b>Whisper ka light model kaafi hai</b><p>Subtitles ke liye chhota "base" model achha kaam karta hai. Prompt me yeh likha hai, warna Claude bada (kai GB ka) model download kar sakta hai.</p></div>
+      <ol class="steps">
+        <li><b>Claude Code kholo</b> ek nayi khaali folder me.</li>
+        <li><b>Yeh prompt paste karo:</b>
+          <div class="prompt"><div class="prompt-h"><span>Prompt 1 · PC tools</span><button class="copy">Copy</button></div><pre>Check my PC and install everything I need for video finishing work. Check if these are installed: Python 3, FFmpeg, and faster-whisper (for subtitle timestamps). Install whatever is missing (on Windows use winget and pip, on Mac use Homebrew and pip) and make sure each one is added to PATH. For faster-whisper, download only the lightweight "base" model. Do not download the medium or large models. When done, verify each tool by showing its version.</pre></div>
+          Claude permission maange to "Yes" karo.</li>
+        <li><b>Check karo sab install hua ya nahi:</b>
+          <div class="prompt"><div class="prompt-h"><span>Prompt · Check</span><button class="copy">Copy</button></div><pre>Show me the versions of Python, FFmpeg and faster-whisper to confirm everything is installed.</pre></div></li>
+      </ol>
+      <div class="note"><b>Agar kuch fail ho jaye</b><p>Claude ko error dikhakar likho: "This failed, please fix it and try again."</p></div>
+
+      <h3><span class="part">Part B</span>ps2-sitcom skill install karo</h3>
+      <ol class="steps" style="--start:3">
+        <li><b>Skill ki .zip download karo</b> Mau Baron ke page se (upar diya link).</li>
+        <li><b>Unzip karo</b> aur <code>ps2-sitcom</code> folder ko Claude skills folder me daal do: Windows par <code>C:\Users\AapkaNaam\.claude\skills</code>, Mac par <code>~/.claude/skills</code>. Ya Claude se kehlwa do:
+          <div class="prompt"><div class="prompt-h"><span>Prompt 2 · Skill</span><button class="copy">Copy</button></div><pre>I downloaded the ps2-sitcom skill zip into my Downloads folder. Unzip it and install the ps2-sitcom folder into my Claude skills folder, then confirm the skill is available.</pre></div></li>
+      </ol>
+
+      <h3><span class="part">Part C</span>AI media connector</h3>
+      <ol class="steps" style="--start:5">
+        <li><b>Arcads ya Higgsfield</b> ka connector Claude me connect karo (Claude ki settings me Connectors). Dono me Nano Banana 2 (images) aur Seedance 2.5 (video) milte hain.</li>
+      </ol>
+
+      <h3><span class="part">Part D</span>Pehla episode</h3>
+      <ol class="steps" style="--start:6">
+        <li><b>Claude ko ek line me idea do</b>, baaki woh step by step karwayega:
+          <div class="prompt"><div class="prompt-h"><span>Prompt · Episode</span><button class="copy">Copy</button></div><pre>Make a PS2 sitcom episode where he buys a boat and they live in Arizona.</pre></div></li>
+      </ol>
+    </section>
+
+    <section id="s4">
+      <h2><span class="n">4</span>Apni cast ek baar banao</h2>
+      <p>Teen roles, hamesha wahi:</p>
+      <div class="beats">
+        <div class="beat"><div class="k">1</div><div><b>"Mm." wala aadmi:</b> har line "Mm." se shuru karta hai aur har bekaar idea ko support karta hai. Awaaz deep, slow, flat.</div></div>
+        <div class="beat"><div class="k">2</div><div><b>Bro:</b> kuch absurd bolta ya khareedta hai. Awaaz loud, hyped, emotional.</div></div>
+        <div class="beat"><div class="k">3</div><div><b>Logic wali aurat:</b> jo sun rahi hai us par yakeen nahi kar paati. Awaaz sharp, gussa ho to fast.</div></div>
+      </div>
+      <p>Har character ki ek <b>turnaround sheet</b> banao: front, side, back aur ek bada portrait, white background par. Video model inhi sheets se chehre aur kapde har shot me same rakhta hai.</p>
+      <div class="prompt"><div class="prompt-h"><span>Character sheet · Nano Banana 2 · 4:3 · 2K</span><button class="copy">Copy</button></div><pre>Original character, early-2000s console game cutscene model (PS2 era): low polygon count with visible flat facets, blurry low-resolution textures, slightly stiff game proportions, flat baked lighting. Role: [one line about who they are in the show]. Adult [man / woman], [age range], [build], [skin tone], [hair], [facial hair or makeup], [eye colour]. Wearing [top], [bottom], [shoes], [accessories]. Expression: [expression]. Turnaround sheet on a plain white background: full body from the front, from the side and from the back, plus a large chest-up portrait on the right. Same character and outfit in every view. No text, no labels, no logos.</pre></div>
+      <div class="note"><b>Tip</b><p>Brackets <code>[ ]</code> wali jagah apne character ki details bharo. Har character ke kapde aur hair alag aur yaad rehne layak rakho, jaise turtleneck + round glasses, ya tracksuit + gold chain.</p></div>
+    </section>
+
+    <section id="s5">
+      <h2><span class="n">5</span>Har location khaali banao</h2>
+      <p>Location ki image me <b>koi insaan nahi</b> hona chahiye. Characters unki sheets se aate hain. Joke ke liye jo prop chahiye woh location me daal do (jaise deewar jitna bada TV, ya darwaze ko block karta TV ka dabba). Har screen dark rakho aur kisi board par likha hua text na ho.</p>
+      <div class="prompt"><div class="prompt-h"><span>Location · Nano Banana 2 · 16:9 · 2K</span><button class="copy">Copy</button></div><pre>Location from an early-2000s console game cutscene (PS2 era): low polygon count with visible flat facets, blurry low-resolution textures, flat baked lighting. [Kind of place] in [city] at [time of day], [light and sky]. From left to right: [3 to 6 things in the room, including the prop the joke needs]. [Mood] feeling. Empty, no people, no text, no logos.</pre></div>
+      <div class="note"><b>Khaali location kyun?</b><p>Location me pehle se log honge to video model confuse hota hai aur characters badal jaate hain. Khaali set + alag character sheets = har shot me same cast.</p></div>
+    </section>
+
+    <section id="s6">
+      <h2><span class="n">6</span>Episode likho</h2>
+      <p><b>15-15 second ke 2 clips</b>, har clip me lagbhag 30 words. Pehli line pehle second me hi bolni hai, aur har line 8 words se chhoti.</p>
+      <div class="beats">
+        <div class="beat"><div class="k">1</div><div><b>Woh obvious sawaal poochti hai</b>, pehle hi second me: "You bought a 98-inch TV?!"</div></div>
+        <div class="beat"><div class="k">2</div><div><b>"Mm." wala jawab deta hai:</b> kuch absurd, bilkul flat: "Mm. Black Friday."</div></div>
+        <div class="beat"><div class="k">3</div><div><b>Woh pushback karti hai, woh aur bada bolta hai:</b> "We live in a studio!" "Mm. Now it's a cinema."</div></div>
+        <div class="beat"><div class="k">4</div><div><b>Clip 2: Bro aata hai aur use pasand aata hai:</b> "Bro. Is that the 98?"</div></div>
+        <div class="beat"><div class="k">5</div><div><b>Dono aadmi poori tarah agree karte hain:</b> "Mm. You can live here." Aur gale milte hain.</div></div>
+        <div class="beat"><div class="k">6</div><div><b>Woh facepalm karti hai.</b> Bina bole. Cut to black.</div></div>
+      </div>
+      <p>Joke roz ki zindagi par rakho: shopping, driving, ghar shift karna, paisa. Kuch ideas:</p>
+      <ul>
+        <li>Usne EMI par sabse mehenga phone liya. "Mm. Investment."</li>
+        <li>Shaadi me poore gym ko bula liya.</li>
+        <li>Sink theek kiya, ab ghar me fountain hai.</li>
+        <li>Bread lene gaya, grill lekar aaya.</li>
+      </ul>
+      <p>25+ ideas aur 2 poore episodes Mau Baron ki prompt library me hain (upar wala link).</p>
+    </section>
+
+    <section id="s7">
+      <h2><span class="n">7</span>Har clip generate karo</h2>
+      <p><b>Seedance 2.5</b> with reference images: 15 seconds, vertical, 720p, audio on. Pehle character sheets attach karo, location sabse last, usi order me jisme prompt unka naam leta hai. Model dialogue se khud awaaz aur lip-sync bana deta hai.</p>
+      <div class="prompt"><div class="prompt-h"><span>Video · Seedance 2.5 · 15s · 9:16 · 720p · audio on</span><button class="copy">Copy</button></div><pre>15-second vertical scene, 5 shots with clean cuts. Early-2000s console game cutscene look: low-poly characters, pixelated textures, soft afternoon window light. Match the faces and style of the references exactly.
+
+CHARACTERS
+- LUCIA = @Image1. Same face, hair and outfit as the reference: oversized cream blazer over a black top, cream trousers, gold hoop earrings, high black ponytail. The only one using logic, fed up. Voice: adult female, sharp, American accent, fast when annoyed.
+- DANTE = @Image2. Same face, hair and outfit as the reference: black turtleneck, charcoal trousers, small round silver glasses. Calm and unbothered, starts every line with a slow "Mm." Voice: deep low male voice, American accent, very slow and flat.
+Keep both characters consistent in every shot.
+
+SETTING
+The tiny studio apartment of @Image3 in the afternoon. A gigantic dark TV covers the entire back wall. A huge empty TV box blocks the front door.
+
+SHOTS
+[0-3s] Close-up: Lucia, pointing at the TV, says: "You bought a ninety-eight inch TV?!"
+[3-5s] Close-up: Dante, arms crossed, says: "Mm. Black Friday."
+[5-8s] Two-shot: Lucia says: "We live in a studio!" Dante says: "Mm. Now it's a cinema."
+[8-12s] Close-up: Lucia, pointing at the box in the doorway, says: "It doesn't even fit through the door!"
+[12-15s] Close-up: Dante says: "Mm. The door is the problem." Lucia stares in silence. Cut to black.
+
+AUDIO
+Fridge hum, distant traffic, a clock ticking. Quieter under dialogue. Every line is spoken on screen by the character who says it, with visible lip movement, no voice-over. Accurate lip-sync. All dialogue in English with American accents.
+
+AVOID
+No subtitles or text, nothing on the TV screen, no logos, no music, no extra dialogue.</pre></div>
+      <div class="note"><b>Apna episode banane ke liye</b><p>Upar wala prompt sirf example hai. Characters ke naam, kapde, SETTING aur SHOTS ki lines apne episode ke hisaab se badlo. Format waisa hi rakho: CHARACTERS → SETTING → SHOTS → AUDIO → AVOID.</p></div>
+      <div class="note warn"><b>Asli mehnat kahan hai</b><p>Video nikalna aasaan hai. Apna style dhoondhna aur 50 episodes tak cast ko same rakhna asli kaam hai. Ek baar style set ho gaya, to skill use baar-baar repeat kar deti hai.</p></div>
+    </section>
+
+    <section id="s8">
+      <h2><span class="n">8</span>Asli PS2 game jaisa feel</h2>
+      <p>Kit me do finishing scripts hain. Skill Claude ko batati hai ki inhe kaise chalana hai:</p>
+      <ol class="steps">
+        <li><b>Script 1:</b> dono clips jodti hai, video ko purane console resolution par gira ke wapas upscale karti hai (taaki edges jagged lagein), aur <b>1.5x speed</b> karti hai, kyunki model lambe pause chhodta hai. Awaaz ka pitch normal rehta hai.</li>
+        <li><b>Script 2:</b> bade <b>yellow subtitles</b> video me burn karti hai (faster-whisper ke timestamps se).</li>
+      </ol>
+    </section>
+
+    <section id="s9">
+      <h2><span class="n">9</span>Post kaise karein</h2>
+      <ul>
+        <li><b>Beech line se shuru karo:</b> pehle second me koi bol raha ho. Kabhi khaali kamre se mat kholo.</li>
+        <li><b>Caption me joke:</b> pehli line ya punchline likho, phir viewer se ek sawaal poocho.</li>
+        <li><b>Har jagah post karo:</b> wahi video TikTok, Instagram Reels aur YouTube Shorts par.</li>
+        <li><b>5-5 ke batch me banao:</b> cast ka fayda tab milta hai jab log unhe 3-4 baar dekh lete hain.</li>
+      </ul>
+      <div class="note warn"><b>Apna original rakho</b><p>Example characters (Dante, Rocco, Lucia) aur example episodes copy karke upload mat karo. Apni cast, apne naam aur apne jokes banao. Wahi aapka channel banata hai.</p></div>
+    </section>
+
+    <section id="s10">
+      <h2><span class="n">10</span>Quick checklist</h2>
+      <p style="color:var(--muted)">Tick karte jao, aapki progress isi browser me save rehti hai.</p>
+      <h3 style="margin-top:10px">Setup (ek baar)</h3>
+      <ul class="check">
+        <li><label><input type="checkbox"><span>Prompt 1: Python, FFmpeg, faster-whisper (base model) install + versions check</span></label></li>
+        <li><label><input type="checkbox"><span>ps2-sitcom skill download karke Claude skills folder me daali</span></label></li>
+        <li><label><input type="checkbox"><span>Arcads ya Higgsfield connector connect kiya</span></label></li>
+        <li><label><input type="checkbox"><span>3 character sheets bani (Mm. wala, Bro, Logic wali)</span></label></li>
+      </ul>
+      <h3>Har episode</h3>
+      <ul class="check">
+        <li><label><input type="checkbox"><span>Joke roz ki zindagi par hai</span></label></li>
+        <li><label><input type="checkbox"><span>Location khaali hai, prop ke saath, koi text nahi</span></label></li>
+        <li><label><input type="checkbox"><span>2 clips × 15s, har line 8 words se kam</span></label></li>
+        <li><label><input type="checkbox"><span>Pehle second me dialogue shuru</span></label></li>
+        <li><label><input type="checkbox"><span>Character sheets pehle, location last attach ki</span></label></li>
+        <li><label><input type="checkbox"><span>Finishing: join + PS2 look + 1.5x + yellow subtitles</span></label></li>
+        <li><label><input type="checkbox"><span>End me facepalm, caption me sawaal</span></label></li>
+      </ul>
+    </section>
+  </main>
+</div>
+
+<footer>
+  <div class="foot">
+    <img src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAIAAAACACAYAAADDPmHLAAAAIGNIUk0AAHomAACAhAAA+gAAAIDoAAB1MAAA6mAAADqYAAAXcJy6UTwAAABGZVhJZk1NACoAAAAIAAMBGgAFAAAAAQAAADIBGwAFAAAAAQAAADoBKAADAAAAAQACAAAAAAAAAAAASAAAAAEAAABIAAAAAQAAAAA46Y49AAAABmJLR0QA/wD/AP+gvaeTAAAACXBIWXMAAAsSAAALEgHS3X78AAAAB3RJTUUH6goVAQQ69d5byQAAACV0RVh0ZGF0ZTpjcmVhdGUAMjAyNi0xMC0yMFQyMzozNzo1NCswMDowMFQDaJ8AAAAldEVYdGRhdGU6bW9kaWZ5ADIwMjYtMTAtMjFUMDE6MDQ6NTcrMDA6MDBJOffLAAAAKHRFWHRkYXRlOnRpbWVzdGFtcAAyMDI2LTEwLTIxVDAxOjA0OjU4KzAwOjAw6GSm/QAAADh0RVh0aWNjOmNvcHlyaWdodABDb3B5cmlnaHQgKGMpIDE5OTggSGV3bGV0dC1QYWNrYXJkIENvbXBhbnn5V3k3AAAAIXRFWHRpY2M6ZGVzY3JpcHRpb24Ac1JHQiBJRUM2MTk2Ni0yLjFXrdpHAAAAJnRFWHRpY2M6bWFudWZhY3R1cmVyAElFQyBodHRwOi8vd3d3LmllYy5jaBx/AEwAAAA3dEVYdGljYzptb2RlbABJRUMgNjE5NjYtMi4xIERlZmF1bHQgUkdCIGNvbG91ciBzcGFjZSAtIHNSR0JEU0ipAAAWC0lEQVR42u2da4wkV3XHf+dWdc/s7E52POvxI2Yha4xxzMNerw0YQQwGEUyAL1YERMpTQo7iDygRisI+EmGb3SQiEl9I5BBFRJESR4q/GBwHFOyssBAm8hpbIC3WGivxY9md3fXau7PTj6p78uHeW1Xd091T86yZ6f5/2O2u7qmuuv//Pefcc8+9JSwRUztnim8FiIF24dgksA+4A7gFuAG42h8foTwuACeB48Ax4CjwtD8eUAMSQMOB86/PLulHpOwXexAf+R8HqAN3AXcDdwLXVN16WxSvAI8DDwOPAS1/PAZSliGEUgLoIj8mJ34auBf4PLC78B0FrH9tyv7OCAswqB1fAr4BfB04548VuSklgoHEDOj1BvgS8EVgyn8eFBgtdt4Rlg3FtXPgAuA88FXgCE4sS7IGfYnqIt+QK/FO4EHgOv++7S/GVN06QwaLI7rm358A7sG5COjkrK8Iol4He5j81L8+gjM70zjiDaMeXxWCFVCcVZ4BfhcYB77nj8d4EYyPb6fRvNTzJB3o4+93AI8AH/YnDKZ+hI2D4BoM8ATwaeAii8QFHQLoQ/4M8CRwPS7qrFd9pyMMRODoeeADwCwDRNDPbxfJfxZHfpsR+ZsBdRxX1+O4m8FxGff6ciaAQu835Gb/SVwSp00ebIyw8VHDcXY1jsMd5KO3DkvffUDII8dHyHv+iPzNhyCC63FcguNWIOe82wWEwO4ILuBrMSJ/M6OG4/DDOE6hK3iXQu8Pfv9O3DDCMhrbbxUELj+CyxNkQWEQgOCGdgb4GS7JkzIa6m0VBC5PAG8ndwUaengg+ks48tuMyN9KiHCcXofjOBxDpnbOhN4/DbyAy+0ro+zeVkPg9DzwVtwEkhjy8eG9OPLbjMjfihAct1M4rgHiEAPUcf5hN6PgbysjcPsSzh20AtF34chPGZG/lWFwHO/GcZ6Rfbf/X5dx0hE2FwLHd4MTwCRu7A+jyH8YEDi+E5g0uALOaxhF/sOCMOq7BthncNW7UKgeGWHLI3B9h8GVbo8wnLjF4Or2YRT9DxMC1zcY3JwxjPz/MCFwfXUYBYwwnJjc9GZfGJmulSBe+SnWD0Zy52UBq53LZozkYxyrmyerZcRdbxXY8AIQIBJIFeYSaPoVCvUIxiOhJhaL0EzdZ6m670/EUDe5GDYiguW62HbXWwU2tABigaaF11qwvSbcPA3vvdyw9zJlz46U6TFhIrYkCG+0DSfnheOvK0+dEf7nDLx0UakZ+KXaxhNCIH8ugd97u+HR/7O80XLiXdfrmNo5s4GaxSH0+PMteNN24XNvET7zFuXmKUs05utWbTD+3u4H++8b8PQl+M6rhm+eEI6+qsQCk3VINkC6K1zu2Qb8zfsMv31dmxv+3ZBawcj6uq4NJ4BY4EICdSP80dsMf/w2y5WT1ikihbZf++K4VkRAQ6OJ+Hy2EMcWagpW+I+XI+57xvDUKctlYyAV+tyM/Cbcvy/i4G0tnj8N73s0wqqLZdbz0jaUC4gFzrbg1mnhwX2wd6YNbSVpgBHXO2ohuJPwj7pGE1AUEUFR0lSwKUSifOLNbT5+jeHLz9b4qx8rdVHqkdPUeqJI/lf2Rey/OYEGiEhlI5kNMwyMBc604LNvjnjyQ8LeaUt7XrDWEAkYydmSjsXPgiqIejmoZp4g8q/aDUGs5cvvafHwR6EWC41kff3tAvJvSmk1gr2qDhtCAIH8P7xW+JfbEuokJG2hZsIFGrSrt5YRAQAqxCKoCq055Tf2NHns48r2ujC/TiLoIP8Ww/53JyTNNBO1VuiEKxdAMPuf2x3xd3stNrEkKcSaz067djJoV0uVtQSqgqhQE6F1SXjPFW0e/biyYx1E0Iv8tGFdwyugigyrACIf8N12mfDNmyy0warBoKgqavuJoLw7gFwEBBE04NaZtRdBB/l7PflN5/ONFjOY1SmgMgEILgirG+HBdwv1SGmn4nuGJ7qvCDobbWUiYE1E0BHt3yTsf0dKMl+wSoi7nzyirQSVCSASON+Ge/cYbp62tNrOHYj1jRFEYO0ai6C16iIokn/fuw0H35Vim0qkgqiiBN/vx6/D5gIEl+F70zbhC78CtNxwLfu8KALXUgNEUDhvCRG4062dCLrJP/SulLTh8hUS7s2SiaDqqaxKBBB8/2/9snDVtpS2FYyajnB4gSUYGBPkWEpguNoiyMhvwX3vMhx6Z4ptgGA6ernxIoAhHQWkCjti+OxVgAUJLbBEEaAuaEytdjRiFe6gg/x3RBx6p8U2BclmMKXjGo2t3vxDBQIwApdSeOek4aZJIBEiKZjoEiLAKqm6BEoUKVHks38Vi+BsC+670XDoxjbpvHWp6g6L1SkCsTJ8w0CD8/+37xSMEdpWEDWdfnoRESTWEhmLEnH89YjnL0QYExFFSmK7AsNs8mftRGAE5i18+UbDoRtTkqbv2tYLtp8IFOhyB1Xwsf4QXO9X68y6UloEqTXEETxxOuK9T8D7H4fbvwcfesLw4/N14jq0iyKwLFsE3y4hAiNuSnfvTuHPr7doUxHye1Gr/ncGiCC7ivXHugvAKowZ2LPNzeqIn6gPIjD0F4FNhVoEx16L+fQP4JnXUhTFqvL92ZSP/Tc8NVunVre0C9O+EnY29A1ddnRwW0kRKFA3brZS1WCUbOsF1QGWYL0bvwfWXwDAuIHp2AVBWZuGQG4RS4AIX3tBuJhYpus5I7vGhLkk4ZPfV344O06tni5JBP1GB6VFoOHMgIYkTy4C7SUClY6/rQLrKoBQr1cT2GYsaFcvGGAJVNU1fgIvzlnGjJAU/rhtYVskXEpSPtVLBLr8mCATwZhwaVBMEIJUWJIIhkYAhZYq/NfVAAVLUBSBZJbAzxP0OGuqi4iA5ccEt820+PbHYEcdGqnz/b2aMySu3P0tLgKyV8MUBCJZo8giIsiCKfDuYPCZS4mguAt/CRHURWjOw21XNPnOXYaxWEi1R9jmrZd7XUIEUnSDQxIE+nbqmAQZJILgDijGBItgURFoORG4nxWsrylADf/1iqWV9ivdyoVLxzUPFsEQFoS4SR5sXsXZUwTaJzAs0WSlRVCiqMRaIarHPHCsxp/+EOJ+mRs1aF8RsFAEqc9uanXbMlRXD6CAtS4wG5go6RTBUiKmUiIYEBNYdfFGPCY8cCzi0NPKrvE8mF1wP+rnNHqKQBZYgs5kUTWoaDbQ93wfNYt1R2HxmGCpWK4IwtN6orrhK89EHDqWsmtskRVHqp7kfiKgQwTuc0WHTQAOBRHYciJwvWzp5nKpgaEiWAvRmOHIsxEHj9nFyQdHJt0i0P7uIMwSDqUAsmyYZNmyQSIQ8AwsL2QqGxOodaY/kL//act0GfLDPVlnPgTJRgS93UF+j8u9p9VAhRagOB4uJwJgRas+FxOBKpBCXBeOPBex/5gjX5fwkwJZ/j8XgfYVATqUo4CQ2GF5IlgB+omg5ealMGPCkedi9nuzvxTygXynLe/bZVBMoLkIqkL1eQANw7tuEfQaIq5OQ/USQb2eYupw5CcR+58p6fMX3FhhYV8I8BggApbv0lYLlSwNy4ZRwUz6YEkkTI4oYq37xPhvB42skikoiuCT34/4z18b58kzyv4fL5N8yHqz+jWLQekqIOoWNapYN9TMHuvXmRZeb1S2NjBfueOHhdJLBP6bJohkddsqiKCRpPz6UUPLKlP1FYQZ4qt++4nAp8CDCBCT1UQMVSoYyFpZCXUBUsj25e5ACu7A+dbVvYxUYSwSUlVq0ifJU/qeTF4Epl0JLV0YGOZucMhiAHwDZUMvPyLoJwKXNvaNtQYoLsteNvl+CCjWPeO5jAhUCyKoCJUJQIPyCzPDOkAEYrVj7mAl6HWGVTEsav115iKQfiJQwWTl4sOaCFLJl0iFwwNFYPO4aRkI8lm7ByIoGkSg+dPee4ogGwGYKhOBFQmgI7EjfvVu4eOB7qCYGiyP4Nvb6jabaGq/oo6VwAV/ikXS3BJAf0uQp42rQbWZwPBKF4qgX2C4nO4i/kbPp8pfXBXz3WtrjBuhYXV1VwWr+EjfTSx0W4JeMUE+81QNKisLL27bJbpQBIMCw6X+lAHOpsr9V8V88XLDrduUR/bUmDBmdUWgihatVbAEOjgwHLrJICUkRshuvrcIcnfQmTEshyL5910Vc/CKiDRRmm14/4QTwbZVEkE2RLXdIkj7iyB0BK1uHFDZ6mBCkUdhOrSXCMARb7LJk3JZmpx8uP+KmEOXRyRtZ6LrAq023F4QwfxKRJB5JimUrwURQC8RSMXVwAGVFYVqJv+limBxljLyrXL/FTUOXh5jW4rJrIlQ6xLBxEpF4C4SRfzCkMEicPc6pJNBWfo3a6jFRRDcwWLIyYf7L69zcJdgU/XbsmhhFs6LIFl9EZDt/tEtArtABAvWRqwzqisKVYDIx0CLi6A4d0Cv13T1/F01Dk5HpAl+0sl9Q7pFwGqKQApC7SWChYGhu9dhswAiqCu9QfxDrBYTQV6z17u/dJJf5+C0IU0tBvH+VrNvro0ICkWfLCYC5w5C2ngILYBH2O9dS4gA6ZsFDNHEWQv3T49z8LKI1GpWmCGenP4iME4EK40Jwvmyt4PcQeonxMwwrgzKYdV2FHv2E4FrWOnbTonCX0/XOTgVzH7uNnRREbDywDCkthU/Z5H/dl8RqN/f3g6bCwgNRqihKycC1WDoc4Tc/piBj4xHoIr19fnFmHFxEaxCYBgql6CcCAC/YxSFvU3XFRUKwBSCs/Ii6B42Ke5RmA0Ld51q8KMG1CJIbZhyLfxkWRGwDBH4z4rLvsuIYCgzgXmrmI4lWINEkC8VX3gaC4wLXLCWT51u8KOGEgcR2DUWgYZVRGTZytxaMVgEwa0N21yAmwIPhPayBDpYBD2QAhMiXLSWT51q8qN5nAh0hSJYEBO4/Q0CYoGmKteOGRC3atilusMIhkUtwbxGJFqNFKpdGdRXBLrAEkhwB7a/t0yBbUEERUuwDBFoGB0UYoJv7akxYYSzSb6jyGupsiMyfGEmAqtEmE6XRX8RhETYubbStNWQUeG6gFARNMgSkInAehEgQnvA5EmHCE41ly2CfO/C3B28bxt8d0+dD+yIMxd+00TEI2+tccuEkPhl40bzDSw79gPqEoHiihB/Pu8FUEEcWF1ZeKjxUx/HS9g0wvqnfjgRiDEoEUoKMRx5VXluXpkw/Z923S2Cb105znvGIUmFSI0r2MgmI/1TRpTsiSNBBGpxrKh7Olk7VfZug6N7Yo63DSpw/ZjbMsY9nSRCNfVpZ4P19yIhyhc/5DNZtggQnpurggWHCncL1wW9v/g6ez6gtaiFKK5z+FXY/3LKWIme0imCFQSGhZXJMZCkrpLnhprwqzUhstBO1FsNQKPsHN2WoDMwdBtkpgn84A1lzFTzHKNqK4KsL/aEBSIIowNViIxw+NU2B15uMx2VD5ZW1R344V3kv5sqpD5erYk36SVFoLhCZzHw7Jzw0zk70KKtJardJMoHgr1EoGqwVokjw+FTCQdeceQr5cgPWCCC+ZUHhm4+31sp/92woVUZEaBCal3zP3RGmUvX/3mBAZVnAnuJQFWxClEUceRUyoFXk2WRH9A5OliZJVB/jXmZWn7NZUWAuqea/qIh/OusZbKCJ5gFVFgQ0vk+iMCNjIQ4gsOnU/afXBn5AQPdwRIyhkWhdoqgnCVAlUQVIuFrJ5WXm87/V5UKqjARZLpm93wkbpUoMhyetRw4uTyz3w99RbDUtLHtZQmklCVIraFu4Ok3hL89lTIV07Hh5XqjoppApXvdfyikiCI4PJtw4GTCrkhWfUv9ThG08phgiaOD3BJIaXeQWiUWpWEj7nkxpWVtZb4/oDILkC0Kxe3HY1UxsXD4TMqBXyTsila0CGggchGkHTFBstTAMFQAl4gJVHFLwUzE779oOTaXMhlJZb4/oLqdQl1L+QSMEBnDkTOWA6dTpteQ/IBuS/DUvLpZRBW3yncJlqB/YOgauG0VoxYxwj3/a3nobJtdsVRq+gMqrgn0GzIZ4fBZ2D/bZpdZPZ+/GIII5mzKJ043+dacswQGIV2WO+gUgVWhbd1ziucRPvdiyt+fbnH5BiEfqlwdHKpwIuHIWeXAmSbTRta853cjBcZFaKvlN083OPRaikWoGUGtoW3z6ykbGFogUTd1XIuFY5eED55I+Ldz7Q1FPlS5OFQBEb5yTtl/tsn0Ovb8bqRADWFC4IHXmtx+ssGjlyyRGOriHgDhSHXEWtz+wakqFkjxr/2un7EYapHhF6nwZyctH3qhxU8upRvG7BchUztn1u2SxDd2DPxs9zb++aLlT8422WXW3ueXRSxwwSoJwh3jEX+wo8ZHtwlX1tRP4hSymGGHizCNJ04kz7bgoTeUh15PeLmlTEUu01d1wNcL6yoAcALYaYRPTtT4xwsttodZuapbooBQsf+GVdrA7jji1nHhveOGd9ThykiYNK5+8BLCudTy80R5rqn8YN7y06ZlLlUmjTBmqh3nL4Z1F0DAJWVDkl9EEEJL4ZIqKRDhSB3Ddfy2QkPdd1BlTGDCSNbjN+q9BVQmgLBJ2mZAqEUWX79S3Fs6fBa8QFjqsFlQ2TZxm6mRFOe6it25WM5pqWYufzVQ+cKQzYxNynkHDHCh6osYoTJcMMBJ/2YrCHqEcghcnzTAcf9mM7nlEVaGwPVxAxyr+mpGqAzHDHDUvxkFhMODwPVRAzwNvELVi9RGWC+ElamvAE+HUcDj/sO06qsbYc0ROH4cPwoAeNj/X3GB0gjrgMDxw+BSwQB14ASwm7XcS3mEqhG4fQm4DmgZcGsfgW/4L43cwNZF4PYbOM5rMrVzJgR/08ALwBR5oDDC1kHg9DzwVuAcbnUaipsUOgd81X85qfpqR1h1BE6/iuM6BjTEAPm+rfAznH9w098jbAUELk8Ab8fFAgIdD7Aj9h/c44+NXMDWQeDyHhzHMT7nEzWalxgf307hgxeAceCDuEBhZAU2N1o4Xv8S+Af/OgE4//qsU4Z3A9CZDXwc+DDQxo0URth8CNw9Adzpj2UcZwKADhGEaq0duDTx9YxEsBkROHse2AdcpFCJd/71WaDLzxdEEMzEDPAscDUjEWwmBK5OAjcBs3SZ/oB+Gb/E/8GsP8Hz5AmjETY2WuQ9fwH53egQQFEZdIpgH86P1MEvhhlhoyHFcVPHcbWPHuR3cbwwwi+MCiAfGTSAfyIfHRicmSk8+mKEiqDknVVw0f7vkEf/fcmHAeQV4gHoLOO/E3gQlywCJ4SI0QTSeiNY4hCXncCN88PUfsfSi17kw4AxfpclCHnkkCf4Oo74W4Dt5Mv+QoZpZBXWBmGJQtgkPcLl9h8APgP8nDzJkxX39CMfShLVZQ2KZmUauBf4PG4quXihQX0jN7F8DGrHl3Czel/H5fahhMnvRmliukQgOPWFH6sDdwF341zENVW33BbFKzgT/zDwGPmoLCa3DEA58mEZPbOHEGKcOwiYxEWgd+BcxA24PMJk1a23yXABN44/jqvcPopLzBUX8tRwnXDJxAf8P4A7+9IYTdpeAAAAAElFTkSuQmCC" alt="Nerd">
+    <div><b>Nerd</b> · Made by <b>Javesh Khan</b><br>
+    Yeh guide Mau Baron (<a href="https://x.com/maubaron" target="_blank" rel="noopener">@maubaron</a>) ki free "The PS2 AI sitcom kit" par based hai. Original kit, ps2-sitcom skill aur poori prompt library: <a href="https://sauce.maubaron.com/r/ps2" target="_blank" rel="noopener">sauce.maubaron.com/r/ps2</a>. Format ka credit <a href="https://www.instagram.com/3ddamien.off/" target="_blank" rel="noopener">@3ddamien.off</a> ko. Tools aur models ki details kit ke time ki hain, badal sakti hain.</div>
+  </div>
+</footer>
+
+<div class="toast" id="toast">Copied!</div>
+
+<script>
+  const icon = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="9" y="9" width="13" height="13" rx="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></svg>';
+  const toast = document.getElementById('toast');
+  function fallbackCopy(text) {
+    const ta = document.createElement('textarea');
+    ta.value = text; ta.style.position = 'fixed'; ta.style.opacity = '0';
+    document.body.appendChild(ta); ta.select();
+    try { document.execCommand('copy'); } catch (e) {}
+    ta.remove();
+  }
+  document.querySelectorAll('.copy').forEach(btn => {
+    btn.innerHTML = icon + 'Copy';
+    btn.addEventListener('click', async () => {
+      const text = btn.closest('.prompt').querySelector('pre').innerText;
+      try { await navigator.clipboard.writeText(text); } catch (e) { fallbackCopy(text); }
+      btn.classList.add('done'); btn.innerHTML = '✓ Copied';
+      toast.classList.add('show');
+      setTimeout(() => { btn.classList.remove('done'); btn.innerHTML = icon + 'Copy'; toast.classList.remove('show'); }, 1600);
+    });
+  });
+
+  // Checklist saved per browser
+  const boxes = [...document.querySelectorAll('.check input')];
+  let saved = [];
+  try { saved = JSON.parse(localStorage.getItem('nerd-ps2-check') || '[]'); } catch (e) {}
+  boxes.forEach((b, i) => {
+    b.checked = !!saved[i];
+    b.addEventListener('change', () => {
+      try { localStorage.setItem('nerd-ps2-check', JSON.stringify(boxes.map(x => x.checked))); } catch (e) {}
+    });
+  });
+
+  // Reading progress + active TOC link
+  const bar = document.getElementById('progress');
+  const links = [...document.querySelectorAll('#toc a')];
+  const secs = links.map(a => document.querySelector(a.getAttribute('href')));
+  function onScroll() {
+    const h = document.documentElement;
+    bar.style.width = (h.scrollTop / (h.scrollHeight - h.clientHeight) * 100) + '%';
+    let cur = 0;
+    secs.forEach((s, i) => { if (s && s.getBoundingClientRect().top < 140) cur = i; });
+    links.forEach((a, i) => a.classList.toggle('active', i === cur));
+  }
+  addEventListener('scroll', onScroll, { passive: true }); onScroll();
+</script>
+</body>
+</html>
